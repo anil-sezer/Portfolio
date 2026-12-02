@@ -371,7 +371,7 @@
     <value>Years Client-Facing &amp; Ops</value>
   </data>
   <data name="Resume_CurrentJob_Title" xml:space="preserve">
-    <value>Senior Backend &amp; Platform Engineer</value>
+    <value>Founding Engineer</value>
   </data>
   <data name="Resume_CurrentJob_Company" xml:space="preserve">
     <value>DolapJet (Smart Locker &amp; Delivery)</value>
@@ -380,13 +380,13 @@
     <value>Oct 2025 – Present</value>
   </data>
   <data name="Resume_CurrentJob_Bullet1" xml:space="preserve">
-    <value>Redesigned the startup's software architecture and managed 7 separate code repositories.</value>
+    <value>Overhauled the early-stage codebase into a production-ready architecture spanning 7 repositories.</value>
   </data>
   <data name="Resume_CurrentJob_Bullet2" xml:space="preserve">
     <value>Integrated the backend, smart-locker kiosks, and Flutter applications into a unified system.</value>
   </data>
   <data name="Resume_CurrentJob_Bullet3" xml:space="preserve">
-    <value>Architected the Linux server and Docker container infrastructure with %99.9 uptime.</value>
+    <value>Architected the Linux server and Docker container infrastructure with 99.9%+ uptime.</value>
   </data>
   <data name="Resume_CurrentJob_Bullet4" xml:space="preserve">
     <value>Led hiring and mentoring of the team.</value>

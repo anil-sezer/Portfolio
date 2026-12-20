@@ -7,8 +7,6 @@
     height: 100vh;
     position: relative;
     overflow: hidden;
-    -webkit-clip-path: inset(0);
-    clip-path: inset(0);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -23,7 +21,8 @@
 
 #hero .hero-bg {
     position: absolute;
-    inset: 0;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -98,7 +97,9 @@
 
 @media (prefers-reduced-motion: no-preference) {
     #hero .hero-bg {
-        position: fixed;
+        top: -8%;
+        height: 108%;
+        will-change: transform;
     }
 }
 
